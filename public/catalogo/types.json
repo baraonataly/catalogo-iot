@@ -1,0 +1,14 @@
+[
+  {
+    "type": "Iluminação e Energia",
+    "description": "Controle a luz e o consumo da casa pelo celular, por voz ou por agendamento. Lâmpadas, fitas de LED, interruptores e tomadas se conectam ao Wi-Fi e respondem na hora.\\Crie cenas para cada momento do dia, programe horários para ligar e desligar aparelhos e acompanhe o consumo de energia, com instalação simples."
+  },
+  {
+    "type": "Conforto e Automação",
+    "description": "Soluções que deixam a casa mais confortável e fazem os ambientes trabalharem por você: cortinas que abrem no horário certo, ar-condicionado controlado à distância e uma central que conecta tudo.\\Com o hub e o controle infravermelho, até aparelhos que não são inteligentes entram na automação. Combine tudo em rotinas, como chegar em casa ou hora de dormir."
+  },
+  {
+    "type": "Segurança",
+    "description": "Acompanhe sua casa de onde estiver. Câmera, sensores de presença e de abertura e sirene trabalham juntos e avisam no celular assim que algo acontece.\\Os dispositivos se integram entre si: um sensor pode acender as luzes, disparar a sirene e iniciar a gravação da câmera de forma automática."
+  }
+]

@@ -1,0 +1,206 @@
+[
+  {
+    "id": "101",
+    "name": "Tomada Inteligente",
+    "description": "Transforma qualquer aparelho comum em um aparelho inteligente. Basta conectar na tomada e controlar pelo aplicativo, por voz ou por horários programados.",
+    "data": {
+      "type": "Iluminação e Energia",
+      "image": "/catalogo/tomada-inteligente.png",
+      "manual": "#",
+      "functions": [
+        "Liga e desliga pelo aplicativo",
+        "Agendamento de horários",
+        "Monitoramento de consumo de energia",
+        "Botão físico para uso manual",
+        "Padrão brasileiro de tomada (3 pinos)"
+      ]
+    }
+  },
+  {
+    "id": "102",
+    "name": "Lâmpada Inteligente RGB",
+    "description": "Lâmpada LED colorida com milhões de cores e tons de branco, para criar o clima certo em cada ambiente.",
+    "data": {
+      "type": "Iluminação e Energia",
+      "image": "/catalogo/lampada-rgb.png",
+      "manual": "#",
+      "functions": [
+        "Milhões de cores",
+        "Brilho e temperatura de cor ajustáveis",
+        "Cenas e agendamentos",
+        "Controle por voz e aplicativo",
+        "Soquete E27"
+      ]
+    }
+  },
+  {
+    "id": "103",
+    "name": "Interruptor Touch 2 Botões",
+    "description": "Interruptor de parede com painel liso e dois botões sensíveis ao toque, cada um controlando um circuito de iluminação.",
+    "data": {
+      "type": "Iluminação e Energia",
+      "image": "/catalogo/interruptor-touch.png",
+      "manual": "#",
+      "functions": [
+        "Dois botões touch independentes",
+        "Painel liso de vidro",
+        "Indicador luminoso de status",
+        "Controle pelo aplicativo",
+        "Instalação em caixa de parede padrão"
+      ]
+    }
+  },
+  {
+    "id": "104",
+    "name": "Fita LED Inteligente",
+    "description": "Fita de LED flexível com controlador Wi-Fi, ideal para iluminação indireta em sancas, móveis e bancadas.",
+    "data": {
+      "type": "Iluminação e Energia",
+      "image": "/catalogo/fita-led.png",
+      "manual": "#",
+      "functions": [
+        "Luz branca quente com brilho ajustável",
+        "Controlador com conexão Wi-Fi",
+        "Efeitos e cenas",
+        "Fita adesiva, de fácil instalação",
+        "Controle por voz e aplicativo"
+      ]
+    }
+  },
+  {
+    "id": "201",
+    "name": "Cortina Motorizada",
+    "description": "Motor silencioso para persianas e cortinas do tipo rolô. Abre e fecha sozinho nos horários que você definir.",
+    "data": {
+      "type": "Conforto e Automação",
+      "image": "/catalogo/cortina-motorizada.png",
+      "manual": "#",
+      "functions": [
+        "Motor silencioso",
+        "Abertura e fechamento pelo aplicativo",
+        "Ajuste de posição em porcentagem",
+        "Programação por horário",
+        "Bateria recarregável"
+      ]
+    }
+  },
+  {
+    "id": "202",
+    "name": "Painel de Climatização",
+    "description": "Painel de parede com display touch que controla o ar-condicionado e mantém a temperatura do ambiente no ponto certo.",
+    "data": {
+      "type": "Conforto e Automação",
+      "image": "/catalogo/painel-climatizacao.png",
+      "manual": "#",
+      "functions": [
+        "Display touch",
+        "Ajuste de temperatura",
+        "Modos refrigerar, aquecer e ventilar",
+        "Agendamento de horários",
+        "Controle remoto pelo aplicativo"
+      ]
+    }
+  },
+  {
+    "id": "203",
+    "name": "Hub Central",
+    "description": "Central que conecta e coordena todos os dispositivos da casa, permitindo criar automações entre eles.",
+    "data": {
+      "type": "Conforto e Automação",
+      "image": "/catalogo/hub-central.png",
+      "manual": "#",
+      "functions": [
+        "Conecta os dispositivos da casa",
+        "Automações entre dispositivos",
+        "Cenas com um toque",
+        "Atualização remota de firmware",
+        "Indicador luminoso de status"
+      ]
+    }
+  },
+  {
+    "id": "204",
+    "name": "Controle IR Universal",
+    "description": "Controla TV, ar-condicionado e outros aparelhos de infravermelho pelo celular, sem precisar de vários controles remotos.",
+    "data": {
+      "type": "Conforto e Automação",
+      "image": "/catalogo/controle-ir.png",
+      "manual": "#",
+      "functions": [
+        "Controla aparelhos por infravermelho",
+        "Biblioteca de marcas e modelos",
+        "Aprende comandos de outros controles",
+        "Cenas e agendamentos",
+        "Controle por voz e aplicativo"
+      ]
+    }
+  },
+  {
+    "id": "301",
+    "name": "Câmera Wi-Fi 360°",
+    "description": "Câmera de vigilância com cabeça giratória, que acompanha o ambiente e envia alertas ao detectar movimento.",
+    "data": {
+      "type": "Segurança",
+      "image": "/catalogo/camera-wifi.png",
+      "manual": "#",
+      "functions": [
+        "Giro horizontal e vertical",
+        "Imagem em alta definição",
+        "Visão noturna",
+        "Detecção de movimento com alertas",
+        "Acesso ao vivo pelo aplicativo"
+      ]
+    }
+  },
+  {
+    "id": "302",
+    "name": "Sensor de Presença",
+    "description": "Sensor infravermelho que detecta movimento no ambiente e pode acionar luzes, câmeras e alertas automaticamente.",
+    "data": {
+      "type": "Segurança",
+      "image": "/catalogo/sensor-presenca.png",
+      "manual": "#",
+      "functions": [
+        "Detecção de movimento por infravermelho",
+        "Sensibilidade ajustável",
+        "Aciona cenas e dispositivos",
+        "Alertas no celular",
+        "Suporte articulado para instalação"
+      ]
+    }
+  },
+  {
+    "id": "303",
+    "name": "Sirene Inteligente",
+    "description": "Sirene com anel luminoso que dá um alerta sonoro e visual quando os sensores de segurança são acionados.",
+    "data": {
+      "type": "Segurança",
+      "image": "/catalogo/sirene.png",
+      "manual": "#",
+      "functions": [
+        "Alarme sonoro e luminoso",
+        "Dispara junto com os sensores",
+        "Volume ajustável",
+        "Modo silencioso, só com aviso luminoso",
+        "Notificação no celular ao disparar"
+      ]
+    }
+  },
+  {
+    "id": "304",
+    "name": "Sensor de Porta e Janela",
+    "description": "Detecta quando uma porta ou janela é aberta ou fechada e avisa na hora. É composto por duas peças: o sensor e o ímã.",
+    "data": {
+      "type": "Segurança",
+      "image": "/catalogo/sensor-porta-janela.png",
+      "manual": "#",
+      "functions": [
+        "Detecta abertura e fechamento",
+        "Notificação imediata no celular",
+        "Aciona cenas, como acender uma luz",
+        "Instalação com adesivo",
+        "Aviso de bateria fraca"
+      ]
+    }
+  }
+]

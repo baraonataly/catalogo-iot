@@ -1,0 +1,53 @@
+[
+  {
+    "id": "102",
+    "name": "Lâmpada Inteligente RGB",
+    "description": "Lâmpada LED colorida com milhões de cores e tons de branco, para criar o clima certo em cada ambiente.",
+    "data": {
+      "type": "Iluminação e Energia",
+      "image": "/catalogo/lampada-rgb.png",
+      "manual": "#",
+      "functions": [
+        "Milhões de cores",
+        "Brilho e temperatura de cor ajustáveis",
+        "Cenas e agendamentos",
+        "Controle por voz e aplicativo",
+        "Soquete E27"
+      ]
+    }
+  },
+  {
+    "id": "202",
+    "name": "Painel de Climatização",
+    "description": "Painel de parede com display touch que controla o ar-condicionado e mantém a temperatura do ambiente no ponto certo.",
+    "data": {
+      "type": "Conforto e Automação",
+      "image": "/catalogo/painel-climatizacao.png",
+      "manual": "#",
+      "functions": [
+        "Display touch",
+        "Ajuste de temperatura",
+        "Modos refrigerar, aquecer e ventilar",
+        "Agendamento de horários",
+        "Controle remoto pelo aplicativo"
+      ]
+    }
+  },
+  {
+    "id": "301",
+    "name": "Câmera Wi-Fi 360°",
+    "description": "Câmera de vigilância com cabeça giratória, que acompanha o ambiente e envia alertas ao detectar movimento.",
+    "data": {
+      "type": "Segurança",
+      "image": "/catalogo/camera-wifi.png",
+      "manual": "#",
+      "functions": [
+        "Giro horizontal e vertical",
+        "Imagem em alta definição",
+        "Visão noturna",
+        "Detecção de movimento com alertas",
+        "Acesso ao vivo pelo aplicativo"
+      ]
+    }
+  }
+]
