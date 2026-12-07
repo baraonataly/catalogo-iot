@@ -1,75 +1,98 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Catálogo IoT
 
-Currently, two official plugins are available:
+Aplicação web desenvolvida como projeto de estudo, com o objetivo de explorar o desenvolvimento de interfaces utilizando React e TypeScript.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+O projeto consiste em um catálogo de dispositivos inteligentes, permitindo visualizar produtos organizados por categorias, consultar suas características e conhecer outros modelos disponíveis.
 
-## React Compiler
+## ✨ Funcionalidades
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Página inicial:** apresentação das categorias de dispositivos.
+- **Navegação por categorias:** visualização dos produtos de acordo com seus segmentos.
+- **Detalhes dos produtos:** exibição de imagens e funcionalidades de cada dispositivo.
+- **Produtos relacionados:** apresentação de outros modelos da mesma categoria.
+- **Tema claro e escuro:** alternância entre diferentes temas da aplicação.
 
-## Expanding the ESLint configuration
+## 🛠️ Tecnologias utilizadas
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- React
+- TypeScript
+- Vite
+- Styled Components
+- Material UI (MUI)
+- React Router DOM
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## 📁 Estrutura do projeto
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+```text
+src/
+├── assets/
+│   ├── icons/
+│   └── images/
+├── components/
+│   └── NavBar/
+├── pages/
+│   ├── Home/
+│   ├── DeviceCategory/
+│   ├── DeviceDetail/
+│   └── Globalstyles.tsx
+├── themes/
+├── App.tsx
+├── main.tsx
+└── types.ts
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-
+public/
+└── catalogo/
+    ├── dispositivos.json
+    ├── types.json
+    ├── 1pertype.json
+    └── imagens/
 ```
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## 🚀 Como executar o projeto
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### Pré-requisitos
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+- [Node.js](https://nodejs.org/)
+- npm
 
+### Instalação
+
+1. Clone o repositório:
+
+```bash
+git clone https://github.com/baraonataly/catalogo-iot.git
 ```
+
+2. Acesse a pasta do projeto:
+
+```bash
+cd catalogo-iot
+```
+
+3. Instale as dependências:
+
+```bash
+npm install
+```
+
+4. Inicie o servidor de desenvolvimento:
+
+```bash
+npm run dev
+```
+
+5. Acesse o endereço disponibilizado pelo Vite no terminal.
+
+## 📦 Scripts disponíveis
+
+| Comando | Descrição |
+|---|---|
+| `npm run dev` | Inicia o ambiente de desenvolvimento |
+| `npm run build` | Gera a versão de produção |
+| `npm run lint` | Executa a análise de código |
+| `npm run preview` | Visualiza a versão de produção |
+
+---
+
+Desenvolvido como projeto de estudo para praticar conceitos de desenvolvimento frontend com React e TypeScript.
