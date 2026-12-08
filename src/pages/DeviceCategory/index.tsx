@@ -87,16 +87,14 @@ const TypeProducts = () => {
         </Breadcrumbs>
 
         <TitleRow>
-          <BackButtonWrapper>
+          <BackButtonWrapper onClick={() => navigate(-1)}>
             <BackArrowButton />
           </BackButtonWrapper>
 
-          <div>
-            <Title>
-              Nossos {deviceType}
-              <AccentDot>.</AccentDot>
-            </Title>
-          </div>
+          <Title>
+            {deviceType}
+            <AccentDot>.</AccentDot>
+          </Title>
         </TitleRow>
 
         <Subtitle>Apresentação</Subtitle>

@@ -9,9 +9,9 @@ export const GlobalStyles = createGlobalStyle`
 
 export const Title = styled.h1`
   color: ${({ theme }) => theme.text};
-  font-size: 75px;
   font-family: "Gilroy", bold, sans-serif;
-  margin: 0%;
+  font-size: 75px;
+  margin: 0;
 
   @media (max-width: 980px) {
     font-size: 55px;
@@ -73,18 +73,27 @@ export const BreadcrumbLink = styled(Link)`
 
 export const TitleRow = styled.div`
   display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: 20px;
 
   @media (min-width: 768px) {
     align-items: center;
   }
 `;
 
-export const BackButtonWrapper = styled.div`
-  margin-right: 15px;
+export const BackButtonWrapper = styled.button`
+  cursor: pointer;
+  background: none;
+  border: none;
+  color: ${({ theme }) => theme.text};
 
-  @media (max-width: 768px) {
-    margin-right: 0dvw;
-    margin-left: -2%;
+  &:active {
+    transform: scale(0.95);
+  }
+
+  &:hover {
+    color: #5db2c9;
   }
 `;
 

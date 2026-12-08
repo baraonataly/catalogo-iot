@@ -105,7 +105,7 @@ const DetailProduct = () => {
         </Breadcrumbs>
 
         <ProductHeader>
-          <BackButtonWrapper>
+          <BackButtonWrapper onClick={() => navigate(-1)}>
             <BackArrowButton />
           </BackButtonWrapper>
           <div>
