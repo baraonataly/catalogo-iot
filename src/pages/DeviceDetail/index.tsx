@@ -1,6 +1,5 @@
 import { useLocation, useNavigate, useParams } from "react-router-dom";
 import { useEffect, useState } from "react";
-import { Breadcrumbs } from "@mui/material";
 import BackArrowButton from "../../assets/icons/BackArrow";
 import type { Device } from "../../types";
 import nextIcon from "../../assets/images/arrow-right.svg";
@@ -17,10 +16,12 @@ import {
   FunctionsWrapper,
   RelatedTitleWrapper,
 } from "./styles";
+
 import {
   AccentDot,
   BackButtonWrapper,
   BreadcrumbLink,
+  BreadcrumbsStyled,
   DetailButton,
   DeviceCard,
   DeviceCardFooter,
@@ -38,6 +39,7 @@ import {
 const DetailProduct = () => {
   const location = useLocation();
   const navigate = useNavigate();
+
   const { id } = useParams();
   const deviceType: string | undefined = location.state?.type;
 
@@ -78,6 +80,7 @@ const DetailProduct = () => {
       console.error("Erro ao buscar dispositivos por tipo", error);
     }
   };
+
   useEffect(() => {
     fetchSameTypeDevices();
   }, []);
@@ -90,8 +93,8 @@ const DetailProduct = () => {
   return (
     <div>
       <TopSection>
-        <Breadcrumbs separator=">" color="#5db2c9">
-          <BreadcrumbLink to="/">Produtos</BreadcrumbLink>{" "}
+        <BreadcrumbsStyled separator=">">
+          <BreadcrumbLink to="/">Produtos</BreadcrumbLink>
           {device?.data.type && (
             <BreadcrumbLink to={`/device/type/${device.data.type}`}>
               {device.data.type}
@@ -102,7 +105,7 @@ const DetailProduct = () => {
               {device.name}
             </BreadcrumbLink>
           )}
-        </Breadcrumbs>
+        </BreadcrumbsStyled>
 
         <ProductHeader>
           <BackButtonWrapper onClick={() => navigate(-1)}>

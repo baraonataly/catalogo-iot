@@ -1,3 +1,4 @@
+import { Breadcrumbs } from "@mui/material";
 import { Link } from "react-router-dom";
 import styled, { createGlobalStyle } from "styled-components";
 
@@ -63,12 +64,35 @@ export const TopSection = styled.div`
   }
 `;
 
+export const BreadcrumbsStyled = styled(Breadcrumbs)`
+  .MuiBreadcrumbs-separator {
+    color: #5db2c9;
+  }
+`;
+
 export const BreadcrumbLink = styled(Link)`
   color: #a3a3a3;
   font-size: 20px;
   font-family: "Gilroy", sans-serif;
   font-weight: bold;
   text-decoration: none;
+
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -3px;
+    left: 0;
+    background: #5db2c9;
+    transition: width 0.2s ease;
+  }
+
+  &:hover::after {
+    width: 100%;
+  }
 `;
 
 export const TitleRow = styled.div`

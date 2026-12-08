@@ -1,6 +1,5 @@
 import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
-import Breadcrumbs from "@mui/material/Breadcrumbs";
 import BackArrowButton from "../../assets/icons/BackArrow";
 import nextIcon from "../../assets/images/arrow-right.svg";
 import type { Device } from "../../types";
@@ -22,6 +21,7 @@ import {
   DeviceNameWrapper,
   DeviceName,
   DetailButton,
+  BreadcrumbsStyled,
 } from "../Globalstyles";
 
 interface TypeDescription {
@@ -32,6 +32,7 @@ interface TypeDescription {
 const TypeProducts = () => {
   const navigate = useNavigate();
   const { type: deviceType } = useParams();
+
   const [devices, setDevices] = useState<Device[] | null>(null);
   const [typeDescription, setTypeDescription] = useState<TypeDescription>();
 
@@ -79,12 +80,12 @@ const TypeProducts = () => {
   return (
     <div>
       <TopSection>
-        <Breadcrumbs separator=">" color="#5db2c9">
+        <BreadcrumbsStyled separator=">">
           <BreadcrumbLink to="/">Produtos</BreadcrumbLink>
           <BreadcrumbLink to={`/device/type/${deviceType}`}>
             {deviceType}
           </BreadcrumbLink>
-        </Breadcrumbs>
+        </BreadcrumbsStyled>
 
         <TitleRow>
           <BackButtonWrapper onClick={() => navigate(-1)}>
