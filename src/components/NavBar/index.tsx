@@ -1,4 +1,5 @@
 import React from "react";
+import { Link } from "react-router-dom";
 
 import {
   Container,
@@ -8,6 +9,7 @@ import {
   SocialBar,
   ThemeSwitch,
 } from "./styles";
+
 import InstagramButton from "../../assets/icons/Instagram";
 import LinkedinButton from "../../assets/icons/Linkedin";
 import YoutubeButton from "../../assets/icons/Youtube";
@@ -25,17 +27,18 @@ const Navbar = ({
   return (
     <Container>
       <LogoWrapper>
-        <a href="/">
+        <Link to="/">
           <LogoImage
             src={
               isDarkTheme
                 ? "/catalogo/logo-dark.svg"
                 : "/catalogo/logo-light.svg"
             }
-            alt="Logo"
+            alt="Catálogo IoT"
           />
-        </a>
+        </Link>
       </LogoWrapper>
+
       <SocialBar>
         <IconLink href="https://www.instagram.com">
           <InstagramButton />

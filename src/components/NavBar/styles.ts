@@ -8,12 +8,8 @@ export const Container = styled.div`
 `;
 
 export const LogoImage = styled.img`
-  width: 40dvw;
-  max-width: 160px;
-
-  @media (max-width: 320px) {
-    width: 35dvw;
-  }
+  width: 20dvw;
+  max-width: 250px;
 `;
 
 export const LogoWrapper = styled.div`
