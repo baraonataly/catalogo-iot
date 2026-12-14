@@ -3,32 +3,47 @@ import { styled } from "styled-components";
 
 export const Container = styled.div`
   display: flex;
+  width: 100%;
+  margin-top: 15px;
+`;
+
+export const ContentWrapper = styled.div`
+  width: 100%;
+
+  display: flex;
+  flex-direction: row;
   align-items: center;
-  width: 98dvw;
+  justify-content: space-between;
+
+  padding: 0 110px;
 `;
 
 export const LogoImage = styled.img`
-  width: 20dvw;
+  width: 100%;
   max-width: 250px;
 `;
 
 export const LogoWrapper = styled.div`
-  margin-left: 15dvw;
-  width: 60%;
-
-  @media (max-width: 440px) {
-    margin-left: 2dvw;
-  }
+  width: 20%;
+  max-width: 250px;
+  min-width: 0;
 `;
 
 export const SocialBar = styled.div`
   display: flex;
   align-items: baseline;
+  gap: 50px;
+`;
+
+export const SocialLinks = styled.div`
+  display: flex;
+  flex-direction: row;
+  align-items: baseline;
+  gap: 10px;
 `;
 
 export const IconLink = styled.a`
   color: ${({ theme }) => theme.text};
-  margin: 0 6px;
 
   @media (max-width: 320px) {
     width: 18px;

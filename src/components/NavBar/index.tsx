@@ -3,10 +3,12 @@ import { Link } from "react-router-dom";
 
 import {
   Container,
+  ContentWrapper,
   IconLink,
   LogoImage,
   LogoWrapper,
   SocialBar,
+  SocialLinks,
   ThemeSwitch,
 } from "./styles";
 
@@ -26,34 +28,38 @@ const Navbar = ({
 
   return (
     <Container>
-      <LogoWrapper>
-        <Link to="/">
-          <LogoImage
-            src={
-              isDarkTheme
-                ? "/catalogo/logo-dark.svg"
-                : "/catalogo/logo-light.svg"
-            }
-            alt="Catálogo IoT"
-          />
-        </Link>
-      </LogoWrapper>
+      <ContentWrapper>
+        <LogoWrapper>
+          <Link to="/">
+            <LogoImage
+              src={
+                isDarkTheme
+                  ? "/catalogo/logo-dark.svg"
+                  : "/catalogo/logo-light.svg"
+              }
+              alt="Catálogo IoT"
+            />
+          </Link>
+        </LogoWrapper>
 
-      <SocialBar>
-        <IconLink href="https://www.instagram.com">
-          <InstagramButton />
-        </IconLink>
-        <IconLink href="https://www.linkedin.com">
-          <LinkedinButton />
-        </IconLink>
-        <IconLink href="https://www.youtube.com">
-          <YoutubeButton />
-        </IconLink>
-        <IconLink href="https://www.facebook.com">
-          <FacebookButton />
-        </IconLink>
-        <ThemeSwitch checked={!isDarkTheme} onChange={toggleTheme} />
-      </SocialBar>
+        <SocialBar>
+          <SocialLinks>
+            <IconLink href="https://www.instagram.com">
+              <InstagramButton />
+            </IconLink>
+            <IconLink href="https://www.linkedin.com">
+              <LinkedinButton />
+            </IconLink>
+            <IconLink href="https://www.youtube.com">
+              <YoutubeButton />
+            </IconLink>
+            <IconLink href="https://www.facebook.com">
+              <FacebookButton />
+            </IconLink>
+          </SocialLinks>
+          <ThemeSwitch checked={!isDarkTheme} onChange={toggleTheme} />
+        </SocialBar>
+      </ContentWrapper>
     </Container>
   );
 };
