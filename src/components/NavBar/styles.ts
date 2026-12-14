@@ -1,5 +1,5 @@
+import Switch from "@mui/material/Switch";
 import { styled } from "styled-components";
-import { Switch } from "@mui/material";
 
 export const Container = styled.div`
   display: flex;
@@ -36,33 +36,35 @@ export const IconLink = styled.a`
 `;
 
 export const ThemeSwitch = styled(Switch)`
-  margin-left: 2dvw;
+  && {
+    width: 42px;
+    height: 26px;
+    padding: 0;
 
-  @media (max-width: 425px) {
-    margin-left: 0;
-  }
+    .MuiSwitch-switchBase {
+      padding: 2px;
+      transition-duration: 300ms;
 
-  & .MuiSwitch-switchBase {
-    &.Mui-checked {
-      transform: translateX(13px);
-      color: #fff;
-      & + .MuiSwitch-track {
-        background-color: #34c759;
-        opacity: 1;
+      &.Mui-checked {
+        transform: translateX(16px);
+        color: #fff;
+
+        & + .MuiSwitch-track {
+          background-color: #65c466;
+          opacity: 1;
+        }
       }
     }
-  }
 
-  & .MuiSwitch-thumb {
-    margin-top: 5px;
-    width: 22px;
-    height: 20px;
-  }
+    .MuiSwitch-thumb {
+      width: 22px;
+      height: 22px;
+    }
 
-  & .MuiSwitch-track {
-    border-radius: 21px;
-    width: 70px;
-    height: 24px;
-    background-color: #787880;
+    .MuiSwitch-track {
+      border-radius: 13px;
+      background-color: #e9e9ea;
+      opacity: 1;
+    }
   }
 `;
