@@ -6,7 +6,6 @@ import NextIcon from "../../assets/icons/NextIcon";
 import DownloadIcon from "../../assets/icons/DownloadIcon";
 
 import {
-  ProductHeader,
   ProductLayout,
   ProductImageBox,
   ProductImage,
@@ -14,6 +13,8 @@ import {
   ManualLink,
   FunctionsWrapper,
   RelatedTitleWrapper,
+  Lamp,
+  Ul,
 } from "./styles";
 
 import {
@@ -21,17 +22,16 @@ import {
   BackButtonWrapper,
   BreadcrumbLink,
   BreadcrumbsStyled,
-  DetailButton,
+  Container,
   DeviceCard,
   DeviceCardFooter,
   DeviceGrid,
   DeviceImage,
-  DeviceImageWrapper,
   DeviceName,
   DeviceNameWrapper,
   Subtitle,
-  Text,
   Title,
+  TitleRow,
   TopSection,
 } from "../Globalstyles";
 
@@ -90,7 +90,7 @@ const DetailProduct = () => {
   };
 
   return (
-    <div>
+    <Container>
       <TopSection>
         <BreadcrumbsStyled separator=">">
           <BreadcrumbLink to="/">Produtos</BreadcrumbLink>
@@ -99,6 +99,7 @@ const DetailProduct = () => {
               {device.data.type}
             </BreadcrumbLink>
           )}
+
           {device?.name && (
             <BreadcrumbLink to={`/device/${device.id}`}>
               {device.name}
@@ -106,38 +107,35 @@ const DetailProduct = () => {
           )}
         </BreadcrumbsStyled>
 
-        <ProductHeader>
+        <TitleRow>
           <BackButtonWrapper onClick={() => navigate(-1)}>
-            <BackArrowButton />
+            <BackArrowButton size={50} />
           </BackButtonWrapper>
-          <div>
-            <Title>{device?.name}</Title>
-          </div>
-        </ProductHeader>
+
+          <Title>{device?.name}</Title>
+        </TitleRow>
 
         <ProductLayout>
-          <div>
+          <Lamp>
             <ProductImageBox>
               <ProductImage src={device?.data.image} alt={device?.name} />
             </ProductImageBox>
-            <div>
-              <ManualButton>
-                <ManualLink href={device?.data.manual}>
-                  Baixar Manual <DownloadIcon />
-                </ManualLink>
-              </ManualButton>
-            </div>
-          </div>
+
+            <ManualButton>
+              <ManualLink href={device?.data.manual}>
+                Baixar Manual <DownloadIcon />
+              </ManualLink>
+            </ManualButton>
+          </Lamp>
 
           <FunctionsWrapper>
             <Subtitle>Funções</Subtitle>
-            <Text>
-              <ul>
-                {device?.data.functions.map((deviceFunction) => (
-                  <li key={deviceFunction}>{deviceFunction}</li>
-                ))}
-              </ul>
-            </Text>
+
+            <Ul>
+              {device?.data.functions.map((deviceFunction) => (
+                <li key={deviceFunction}>{deviceFunction}</li>
+              ))}
+            </Ul>
           </FunctionsWrapper>
         </ProductLayout>
       </TopSection>
@@ -152,30 +150,30 @@ const DetailProduct = () => {
         {sameTypeDevices
           .filter((relatedDevice) => relatedDevice.id !== id)
           .map((relatedDevice) => (
-            <DeviceCard key={relatedDevice.id}>
-              <DeviceImageWrapper>
+            <DeviceCard
+              key={relatedDevice.id}
+              onClick={() =>
+                goToDevice(relatedDevice.id, relatedDevice.data.type)
+              }
+            >
+              <div>
                 <DeviceImage
                   src={relatedDevice.data.image}
                   alt={relatedDevice.name}
                 />
-              </DeviceImageWrapper>
+              </div>
+
               <DeviceCardFooter>
                 <DeviceNameWrapper>
                   <DeviceName>{relatedDevice.name}</DeviceName>
                 </DeviceNameWrapper>
-                <DetailButton
-                  onClick={() =>
-                    goToDevice(relatedDevice.id, relatedDevice.data.type)
-                  }
-                  aria-label={`Ver detalhes de ${relatedDevice.name}`}
-                >
-                  <NextIcon />
-                </DetailButton>
+
+                <NextIcon size={45} />
               </DeviceCardFooter>
             </DeviceCard>
           ))}
       </DeviceGrid>
-    </div>
+    </Container>
   );
 };
 

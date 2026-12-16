@@ -1,75 +1,47 @@
 import styled from "styled-components";
 
-export const ProductHeader = styled.div`
+export const ProductLayout = styled.div`
   display: flex;
   flex-direction: row;
-  align-items: center;
+  align-items: start;
+  gap: 40px;
 
-  margin-top: 1.5%;
-  margin-bottom: 5%;
-`;
-
-export const ProductLayout = styled.div`
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-
-  @media (max-width: 1000px) {
-    grid-template-columns: 1fr;
-  }
-
-  @media (min-width: 1000px) {
-    gap: 4%;
+  @media (max-width: 768px) {
+    gap: 40px;
+    flex-direction: column;
   }
 `;
 
 export const ProductImageBox = styled.div`
-  background: #fff;
-  max-height: 490px;
-  min-height: 230px;
-  height: 60dvh;
-
-  max-width: 400px;
-  min-width: 300px;
-
-  border-radius: 15px;
-  border: 3px solid #f5f5f5;
   display: flex;
   align-items: center;
   justify-content: center;
 
-  @media (max-width: 425px) {
-    width: 90dvw;
-    height: 50dvh;
-    max-width: 300px;
-  }
+  background: #fff;
+  border-radius: 15px;
+  border: 1px solid #f5f5f5;
 `;
 
 export const ProductImage = styled.img`
-  min-width: 280px;
-
-  @media (max-width: 425px) {
-    min-width: 230px;
-  }
+  width: 100%;
+  min-width: 300px;
+  max-width: 400px;
 `;
 
 export const ManualButton = styled.button`
-  background: #fff;
-  width: 410px;
-  border-radius: 7px;
-  border: 3px solid #f5f5f5;
-
-  margin-top: 10%;
   display: flex;
   align-items: center;
   justify-content: center;
 
-  @media (max-width: 425px) {
-    max-width: 310px;
-  }
+  width: 100%;
+  border-radius: 7px;
+  border: 1px solid #f5f5f5;
 `;
 
 export const ManualLink = styled.a`
-  width: 145px;
+  display: flex;
+  align-items: center;
+
   color: #292929;
   font-size: 16px;
   font-family: "Gilroy", sans-serif;
@@ -79,24 +51,51 @@ export const ManualLink = styled.a`
 
   padding: 10px;
   gap: 10px;
-
-  display: flex;
-  align-items: center;
 `;
 
 export const FunctionsWrapper = styled.div`
-  margin-top: -45px;
+  display: flex;
+  flex-direction: column;
+
+  width: 50%;
+  gap: 10px;
+  margin-top: 10px;
 
   @media (max-width: 1000px) {
-    margin-top: 0px;
+    width: 100%;
+  }
+`;
+
+export const Ul = styled.ul`
+  display: flex;
+  flex-direction: column;
+
+  color: ${({ theme }) => theme.text};
+  font-family: "Gilroy", sans-serif;
+  font-size: 25px;
+  gap: 5px;
+
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+`;
+
+export const Lamp = styled.div`
+  display: flex;
+  flex-direction: column;
+
+  width: 50%;
+  gap: 15px;
+
+  @media (max-width: 1000px) {
+    width: 100%;
   }
 `;
 
 export const RelatedTitleWrapper = styled.div`
-  margin-left: 10dvw;
-  width: 85dvw;
+  margin: 35px 10px 0px;
 
-  @media (max-width: 425px) {
-    margin-top: -10%;
+  @media (max-width: 768px) {
+    margin: 40px 10px 12px;
   }
 `;

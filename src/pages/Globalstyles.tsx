@@ -147,11 +147,6 @@ export const DeviceGrid = styled.div`
   }
 `;
 
-export const DeviceImageWrapper = styled.div`
-  display: flex;
-  justify-content: center;
-`;
-
 export const DeviceName = styled.span`
   color: #292929;
   font-size: 22px;
@@ -225,10 +220,4 @@ export const DeviceNameWrapper = styled.div`
   padding: 10px 0;
   height: 40px;
   width: 80%;
-`;
-
-export const DetailButton = styled.button`
-  background-color: #f5f5f5;
-  border: 0;
-  cursor: pointer;
 `;
