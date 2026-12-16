@@ -1,7 +1,6 @@
 import { useEffect, useState } from "react";
 import { useNavigate, useParams } from "react-router-dom";
 import BackArrowButton from "../../assets/icons/BackArrow";
-import nextIcon from "../../assets/images/arrow-right.svg";
 import type { Device } from "../../types";
 
 import {
@@ -15,14 +14,15 @@ import {
   AccentDot,
   DeviceGrid,
   DeviceCard,
-  DeviceImageWrapper,
   DeviceImage,
   DeviceCardFooter,
   DeviceNameWrapper,
   DeviceName,
-  DetailButton,
   BreadcrumbsStyled,
+  Container,
+  ModelsWrapper,
 } from "../Globalstyles";
+import NextIcon from "../../assets/icons/NextIcon";
 
 interface TypeDescription {
   type: string;
@@ -78,58 +78,60 @@ const TypeProducts = () => {
   };
 
   return (
-    <div>
+    <Container>
       <TopSection>
-        <BreadcrumbsStyled separator=">">
-          <BreadcrumbLink to="/">Produtos</BreadcrumbLink>
-          <BreadcrumbLink to={`/device/type/${deviceType}`}>
-            {deviceType}
-          </BreadcrumbLink>
-        </BreadcrumbsStyled>
+        <div>
+          <BreadcrumbsStyled separator=">">
+            <BreadcrumbLink to="/">Produtos</BreadcrumbLink>
+            <BreadcrumbLink to={`/device/type/${deviceType}`}>
+              {deviceType}
+            </BreadcrumbLink>
+          </BreadcrumbsStyled>
 
-        <TitleRow>
-          <BackButtonWrapper onClick={() => navigate(-1)}>
-            <BackArrowButton />
-          </BackButtonWrapper>
+          <TitleRow>
+            <BackButtonWrapper onClick={() => navigate(-1)}>
+              <BackArrowButton size={50} />
+            </BackButtonWrapper>
 
-          <Title>
-            {deviceType}
-            <AccentDot>.</AccentDot>
-          </Title>
-        </TitleRow>
+            <Title>
+              {deviceType}
+              <AccentDot>.</AccentDot>
+            </Title>
+          </TitleRow>
+        </div>
 
         <Subtitle>Apresentação</Subtitle>
 
         {typeDescription?.description.split("\\").map((paragraph, index) => (
           <Text key={index}>{paragraph}</Text>
         ))}
-
-        <Subtitle>Modelos</Subtitle>
       </TopSection>
+
+      <ModelsWrapper>
+        <Subtitle>Modelos</Subtitle>
+      </ModelsWrapper>
 
       <DeviceGrid>
         {devices &&
           devices.map((device) => (
-            <DeviceCard key={device.id}>
-              <DeviceImageWrapper>
+            <DeviceCard
+              key={device.id}
+              onClick={() => goToDevice(device.id, device.data.type)}
+            >
+              <div>
                 <DeviceImage src={device.data.image} alt={device.name} />
-              </DeviceImageWrapper>
+              </div>
               <DeviceCardFooter>
                 <DeviceNameWrapper>
                   <DeviceName>{device.name}</DeviceName>
                 </DeviceNameWrapper>
 
-                <DetailButton
-                  onClick={() => goToDevice(device.id, device.data.type)}
-                  aria-label={`Ver detalhes de ${device.name}`}
-                >
-                  <img src={nextIcon} alt="" />
-                </DetailButton>
+                <NextIcon size={45} />
               </DeviceCardFooter>
             </DeviceCard>
           ))}
       </DeviceGrid>
-    </div>
+    </Container>
   );
 };
 
