@@ -2,8 +2,8 @@ import { useLocation, useNavigate, useParams } from "react-router-dom";
 import { useEffect, useState } from "react";
 import BackArrowButton from "../../assets/icons/BackArrow";
 import type { Device } from "../../types";
-import nextIcon from "../../assets/images/arrow-right.svg";
-import downloadIcon from "../../assets/images/download-paper.svg";
+import NextIcon from "../../assets/icons/NextIcon";
+import DownloadIcon from "../../assets/icons/DownloadIcon";
 
 import {
   ProductHeader,
@@ -12,7 +12,6 @@ import {
   ProductImage,
   ManualButton,
   ManualLink,
-  DownloadIcon,
   FunctionsWrapper,
   RelatedTitleWrapper,
 } from "./styles";
@@ -124,7 +123,7 @@ const DetailProduct = () => {
             <div>
               <ManualButton>
                 <ManualLink href={device?.data.manual}>
-                  Baixar Manual <DownloadIcon src={downloadIcon} alt="" />
+                  Baixar Manual <DownloadIcon />
                 </ManualLink>
               </ManualButton>
             </div>
@@ -170,7 +169,7 @@ const DetailProduct = () => {
                   }
                   aria-label={`Ver detalhes de ${relatedDevice.name}`}
                 >
-                  <img src={nextIcon} alt="" />
+                  <NextIcon />
                 </DetailButton>
               </DeviceCardFooter>
             </DeviceCard>

@@ -77,12 +77,11 @@ export const ManualLink = styled.a`
   text-decoration: none;
   cursor: pointer;
 
+  padding: 10px;
+  gap: 10px;
+
   display: flex;
   align-items: center;
-`;
-
-export const DownloadIcon = styled.img`
-  margin: 5%;
 `;
 
 export const FunctionsWrapper = styled.div`
