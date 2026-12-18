@@ -5,7 +5,7 @@
     "description": "Transforma qualquer aparelho comum em um aparelho inteligente. Basta conectar na tomada e controlar pelo aplicativo, por voz ou por horários programados.",
     "type": "Iluminação e Energia",
     "image": "/catalogo/tomada-inteligente.png",
-    "manual": "#",
+    "manual": "/catalogo/manuals/manual-iluminacao-e-energia.pdf",
     "functions": [
       "Liga e desliga pelo aplicativo",
       "Agendamento de horários",
@@ -20,7 +20,7 @@
     "description": "Lâmpada LED colorida com milhões de cores e tons de branco, para criar o clima certo em cada ambiente.",
     "type": "Iluminação e Energia",
     "image": "/catalogo/lampada-rgb.png",
-    "manual": "#",
+    "manual": "/catalogo/manuals/manual-iluminacao-e-energia.pdf",
     "functions": [
       "Milhões de cores",
       "Brilho e temperatura de cor ajustáveis",
@@ -35,7 +35,7 @@
     "description": "Interruptor de parede com painel liso e dois botões sensíveis ao toque, cada um controlando um circuito de iluminação.",
     "type": "Iluminação e Energia",
     "image": "/catalogo/interruptor-touch.png",
-    "manual": "#",
+    "manual": "/catalogo/manuals/manual-iluminacao-e-energia.pdf",
     "functions": [
       "Dois botões touch independentes",
       "Painel liso de vidro",
@@ -50,7 +50,7 @@
     "description": "Fita de LED flexível com controlador Wi-Fi, ideal para iluminação indireta em sancas, móveis e bancadas.",
     "type": "Iluminação e Energia",
     "image": "/catalogo/fita-led.png",
-    "manual": "#",
+    "manual": "/catalogo/manuals/manual-iluminacao-e-energia.pdf",
     "functions": [
       "Luz branca quente com brilho ajustável",
       "Controlador com conexão Wi-Fi",
@@ -65,7 +65,7 @@
     "description": "Motor silencioso para persianas e cortinas do tipo rolô. Abre e fecha sozinho nos horários que você definir.",
     "type": "Conforto e Automação",
     "image": "/catalogo/cortina-motorizada.png",
-    "manual": "#",
+    "manual": "/catalogo/manuals/manual-conforto-e-automacao.pdf",
     "functions": [
       "Motor silencioso",
       "Abertura e fechamento pelo aplicativo",
@@ -80,7 +80,7 @@
     "description": "Painel de parede com display touch que controla o ar-condicionado e mantém a temperatura do ambiente no ponto certo.",
     "type": "Conforto e Automação",
     "image": "/catalogo/painel-climatizacao.png",
-    "manual": "#",
+    "manual": "/catalogo/manuals/manual-conforto-e-automacao.pdf",
     "functions": [
       "Display touch",
       "Ajuste de temperatura",
@@ -95,7 +95,7 @@
     "description": "Central que conecta e coordena todos os dispositivos da casa, permitindo criar automações entre eles.",
     "type": "Conforto e Automação",
     "image": "/catalogo/hub-central.png",
-    "manual": "#",
+    "manual": "/catalogo/manuals/manual-conforto-e-automacao.pdf",
     "functions": [
       "Conecta os dispositivos da casa",
       "Automações entre dispositivos",
@@ -110,7 +110,7 @@
     "description": "Controla TV, ar-condicionado e outros aparelhos de infravermelho pelo celular, sem precisar de vários controles remotos.",
     "type": "Conforto e Automação",
     "image": "/catalogo/controle-ir.png",
-    "manual": "#",
+    "manual": "/catalogo/manuals/manual-conforto-e-automacao.pdf",
     "functions": [
       "Controla aparelhos por infravermelho",
       "Biblioteca de marcas e modelos",
@@ -125,7 +125,7 @@
     "description": "Câmera de vigilância com cabeça giratória, que acompanha o ambiente e envia alertas ao detectar movimento.",
     "type": "Segurança",
     "image": "/catalogo/camera-wifi.png",
-    "manual": "#",
+    "manual": "/catalogo/manuals/manual-seguranca.pdf",
     "functions": [
       "Giro horizontal e vertical",
       "Imagem em alta definição",
@@ -140,7 +140,7 @@
     "description": "Sensor infravermelho que detecta movimento no ambiente e pode acionar luzes, câmeras e alertas automaticamente.",
     "type": "Segurança",
     "image": "/catalogo/sensor-presenca.png",
-    "manual": "#",
+    "manual": "/catalogo/manuals/manual-seguranca.pdf",
     "functions": [
       "Detecção de movimento por infravermelho",
       "Sensibilidade ajustável",
@@ -155,7 +155,7 @@
     "description": "Sirene com anel luminoso que dá um alerta sonoro e visual quando os sensores de segurança são acionados.",
     "type": "Segurança",
     "image": "/catalogo/sirene.png",
-    "manual": "#",
+    "manual": "/catalogo/manuals/manual-seguranca.pdf",
     "functions": [
       "Alarme sonoro e luminoso",
       "Dispara junto com os sensores",
@@ -170,7 +170,7 @@
     "description": "Detecta quando uma porta ou janela é aberta ou fechada e avisa na hora. É composto por duas peças: o sensor e o ímã.",
     "type": "Segurança",
     "image": "/catalogo/sensor-porta-janela.png",
-    "manual": "#",
+    "manual": "/catalogo/manuals/manual-seguranca.pdf",
     "functions": [
       "Detecta abertura e fechamento",
       "Notificação imediata no celular",
