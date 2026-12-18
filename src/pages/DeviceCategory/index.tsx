@@ -37,7 +37,9 @@ const TypeProducts = () => {
     error: errorDescription,
   } = useCategoryDescription(deviceType ?? "");
 
-  const devicesByType = data?.filter((device) => device.type === deviceType);
+  const devicesByType = data?.filter(
+    (device) => device.type === dataDescription?.type,
+  );
 
   const goToDevice = (id: string) => {
     navigate(`/device/${id}`);
@@ -59,7 +61,7 @@ const TypeProducts = () => {
           <BreadcrumbsStyled separator=">">
             <BreadcrumbLink to="/">Produtos</BreadcrumbLink>
             <BreadcrumbLink to={`/device/type/${deviceType}`}>
-              {deviceType}
+              {dataDescription?.type}
             </BreadcrumbLink>
           </BreadcrumbsStyled>
 
@@ -69,7 +71,7 @@ const TypeProducts = () => {
             </BackButtonWrapper>
 
             <Title>
-              {deviceType}
+              {dataDescription?.type}
               <AccentDot>.</AccentDot>
             </Title>
           </TitleRow>

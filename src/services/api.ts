@@ -1,4 +1,5 @@
 import type { Device, TypeDescription } from "../types/types";
+import createSlug from "../utils/createSlug";
 import { getJson } from "./http";
 
 export const getDevices = () => getJson<Device[]>("/catalogo/devices.json");
@@ -9,7 +10,7 @@ export const getFeaturedDevices = () =>
 export const getTypeDevices = () =>
   getJson<TypeDescription[]>("/catalogo/categories.json");
 
-export const getDescriptionDevicesByType = async (type: string) => {
+export const getDescriptionDevicesByType = async (slug: string) => {
   const devices = await getTypeDevices();
-  return devices.find((device) => device.type === type);
+  return devices.find((device) => createSlug(device.type) === slug);
 };

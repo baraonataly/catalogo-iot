@@ -10,6 +10,7 @@ import {
   CategoryImage,
   CategoryName,
 } from "./styles";
+import createSlug from "../../utils/createSlug";
 
 const Home = () => {
   const { data, isLoading, error } = useFeaturedDevices();
@@ -17,7 +18,7 @@ const Home = () => {
   const navigate = useNavigate();
 
   const goToCategory = (type: string) => {
-    navigate(`/device/type/${type}`);
+    navigate(`/device/type/${createSlug(type)}`);
   };
 
   if (isLoading) {

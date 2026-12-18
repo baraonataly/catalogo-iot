@@ -6,6 +6,8 @@ import DownloadIcon from "../../assets/icons/DownloadIcon";
 
 import { useDevices } from "../../hooks/useDevices";
 
+import createSlug from "../../utils/createSlug";
+
 import {
   ProductLayout,
   ProductImageBox,
@@ -66,7 +68,7 @@ const DetailProduct = () => {
         <BreadcrumbsStyled separator=">">
           <BreadcrumbLink to="/">Produtos</BreadcrumbLink>
 
-          <BreadcrumbLink to={`/device/type/${device?.type}`}>
+          <BreadcrumbLink to={`/device/type/${createSlug(device?.type ?? "")}`}>
             {device?.type}
           </BreadcrumbLink>
 
