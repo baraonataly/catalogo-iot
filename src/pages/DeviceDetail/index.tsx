@@ -12,12 +12,11 @@ import {
   ProductLayout,
   ProductImageBox,
   ProductImage,
-  ManualButton,
-  ManualLink,
   FunctionsWrapper,
   RelatedTitleWrapper,
   Lamp,
   Ul,
+  ManualLink,
 } from "./styles";
 
 import {
@@ -91,11 +90,9 @@ const DetailProduct = () => {
               <ProductImage src={device?.image} alt={device?.name} />
             </ProductImageBox>
 
-            <ManualButton>
-              <ManualLink href={device?.manual}>
-                Baixar Manual <DownloadIcon />
-              </ManualLink>
-            </ManualButton>
+            <ManualLink href={device?.manual} download>
+              Baixar Manual <DownloadIcon />
+            </ManualLink>
           </Lamp>
 
           <FunctionsWrapper>

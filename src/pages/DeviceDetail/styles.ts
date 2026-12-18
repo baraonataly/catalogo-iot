@@ -13,6 +13,7 @@ export const ProductLayout = styled.div`
 `;
 
 export const ProductImageBox = styled.div`
+  width: 100%;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -28,19 +29,16 @@ export const ProductImage = styled.img`
   max-width: 400px;
 `;
 
-export const ManualButton = styled.button`
+export const ManualLink = styled.a`
   display: flex;
   align-items: center;
   justify-content: center;
 
   width: 100%;
+  box-sizing: border-box;
+  background-color: #f5f5f5;
   border-radius: 7px;
   border: 1px solid #f5f5f5;
-`;
-
-export const ManualLink = styled.a`
-  display: flex;
-  align-items: center;
 
   color: #292929;
   font-size: 16px;
@@ -51,6 +49,12 @@ export const ManualLink = styled.a`
 
   padding: 10px;
   gap: 10px;
+
+  &:hover,
+  &:focus-visible {
+    outline: 2px solid #5db2c9;
+    outline-offset: 3px;
+  }
 `;
 
 export const FunctionsWrapper = styled.div`
