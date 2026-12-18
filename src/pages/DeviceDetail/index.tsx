@@ -1,9 +1,10 @@
-import { useLocation, useNavigate, useParams } from "react-router-dom";
-import { useEffect, useState } from "react";
+import { useNavigate, useParams } from "react-router-dom";
+
 import BackArrowButton from "../../assets/icons/BackArrow";
-import type { Device } from "../../types";
 import NextIcon from "../../assets/icons/NextIcon";
 import DownloadIcon from "../../assets/icons/DownloadIcon";
+
+import { useDevices } from "../../hooks/useDevices";
 
 import {
   ProductLayout,
@@ -36,75 +37,42 @@ import {
 } from "../Globalstyles";
 
 const DetailProduct = () => {
-  const location = useLocation();
   const navigate = useNavigate();
-
   const { id } = useParams();
-  const deviceType: string | undefined = location.state?.type;
 
-  const [device, setDevice] = useState<Device>();
-  const [sameTypeDevices, setSameTypeDevices] = useState<Device[]>([]);
+  const { data, isLoading, error } = useDevices();
 
-  const fetchDevice = async () => {
-    try {
-      fetch("/catalogo/dispositivos.json")
-        .then((response) => response.json())
-        .then((devices: Device[]) => {
-          setDevice(devices.find((item) => item.id === id));
-        })
-        .catch((error) => {
-          console.error("Error loading the JSON file:", error);
-        });
-    } catch (error) {
-      console.error("Erro ao buscar dispositivo", error);
-    }
-  };
-  useEffect(() => {
-    fetchDevice();
-  }, [location]);
+  const device = data?.find((device) => device.id === id);
+  const devicesByType = data?.filter(
+    (item) => item.type === device?.type && item.id !== device?.id,
+  );
 
-  const fetchSameTypeDevices = async () => {
-    try {
-      fetch("/catalogo/dispositivos.json")
-        .then((response) => response.json())
-        .then((devices: Device[]) => {
-          setSameTypeDevices(
-            devices.filter((item) => item.data.type === deviceType),
-          );
-        })
-        .catch((error) => {
-          console.error("Error loading the JSON file:", error);
-        });
-    } catch (error) {
-      console.error("Erro ao buscar dispositivos por tipo", error);
-    }
-  };
-
-  useEffect(() => {
-    fetchSameTypeDevices();
-  }, []);
-
-  const goToDevice = (deviceId: string, type: string) => {
-    navigate(`/device/${deviceId}`, { state: { type } });
+  const goToDevice = (deviceId: string) => {
+    navigate(`/device/${deviceId}`);
     window.scrollTo(0, 0);
   };
+
+  if (isLoading) {
+    return <p>Carregando...</p>;
+  }
+
+  if (error) {
+    return <p>{error}</p>;
+  }
 
   return (
     <Container>
       <TopSection>
         <BreadcrumbsStyled separator=">">
           <BreadcrumbLink to="/">Produtos</BreadcrumbLink>
-          {device?.data.type && (
-            <BreadcrumbLink to={`/device/type/${device.data.type}`}>
-              {device.data.type}
-            </BreadcrumbLink>
-          )}
 
-          {device?.name && (
-            <BreadcrumbLink to={`/device/${device.id}`}>
-              {device.name}
-            </BreadcrumbLink>
-          )}
+          <BreadcrumbLink to={`/device/type/${device?.type}`}>
+            {device?.type}
+          </BreadcrumbLink>
+
+          <BreadcrumbLink to={`/device/${device?.id}`}>
+            {device?.name}
+          </BreadcrumbLink>
         </BreadcrumbsStyled>
 
         <TitleRow>
@@ -118,11 +86,11 @@ const DetailProduct = () => {
         <ProductLayout>
           <Lamp>
             <ProductImageBox>
-              <ProductImage src={device?.data.image} alt={device?.name} />
+              <ProductImage src={device?.image} alt={device?.name} />
             </ProductImageBox>
 
             <ManualButton>
-              <ManualLink href={device?.data.manual}>
+              <ManualLink href={device?.manual}>
                 Baixar Manual <DownloadIcon />
               </ManualLink>
             </ManualButton>
@@ -132,7 +100,7 @@ const DetailProduct = () => {
             <Subtitle>Funções</Subtitle>
 
             <Ul>
-              {device?.data.functions.map((deviceFunction) => (
+              {device?.functions.map((deviceFunction) => (
                 <li key={deviceFunction}>{deviceFunction}</li>
               ))}
             </Ul>
@@ -147,31 +115,24 @@ const DetailProduct = () => {
       </RelatedTitleWrapper>
 
       <DeviceGrid>
-        {sameTypeDevices
-          .filter((relatedDevice) => relatedDevice.id !== id)
-          .map((relatedDevice) => (
-            <DeviceCard
-              key={relatedDevice.id}
-              onClick={() =>
-                goToDevice(relatedDevice.id, relatedDevice.data.type)
-              }
-            >
-              <div>
-                <DeviceImage
-                  src={relatedDevice.data.image}
-                  alt={relatedDevice.name}
-                />
-              </div>
+        {devicesByType?.map((relatedDevice) => (
+          <DeviceCard
+            key={relatedDevice.id}
+            onClick={() => goToDevice(relatedDevice.id)}
+          >
+            <div>
+              <DeviceImage src={relatedDevice.image} alt={relatedDevice.name} />
+            </div>
 
-              <DeviceCardFooter>
-                <DeviceNameWrapper>
-                  <DeviceName>{relatedDevice.name}</DeviceName>
-                </DeviceNameWrapper>
+            <DeviceCardFooter>
+              <DeviceNameWrapper>
+                <DeviceName>{relatedDevice.name}</DeviceName>
+              </DeviceNameWrapper>
 
-                <NextIcon size={45} />
-              </DeviceCardFooter>
-            </DeviceCard>
-          ))}
+              <NextIcon size={45} />
+            </DeviceCardFooter>
+          </DeviceCard>
+        ))}
       </DeviceGrid>
     </Container>
   );
