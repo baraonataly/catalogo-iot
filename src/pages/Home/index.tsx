@@ -21,7 +21,7 @@ const Home = () => {
   };
 
   if (isLoading) {
-    return <p>Carregnado...</p>;
+    return <p>Carregando...</p>;
   }
 
   if (error) {

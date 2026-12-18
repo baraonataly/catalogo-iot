@@ -45,7 +45,7 @@ const TypeProducts = () => {
   };
 
   if (isLoading || isLoadingDescription) {
-    return <p>Carregnado...</p>;
+    return <p>Carregando...</p>;
   }
 
   if (error || errorDescription) {
