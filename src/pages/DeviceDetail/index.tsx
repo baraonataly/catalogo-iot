@@ -11,7 +11,6 @@ import createSlug from "../../utils/createSlug";
 import {
   ProductLayout,
   ProductImageBox,
-  ProductImage,
   FunctionsWrapper,
   RelatedTitleWrapper,
   Lamp,
@@ -87,7 +86,7 @@ const DetailProduct = () => {
         <ProductLayout>
           <Lamp>
             <ProductImageBox>
-              <ProductImage src={device?.image} alt={device?.name} />
+              <DeviceImage src={device?.image} alt={device?.name} />
             </ProductImageBox>
 
             <ManualLink href={device?.manual} download>

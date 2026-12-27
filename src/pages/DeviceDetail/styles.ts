@@ -23,12 +23,6 @@ export const ProductImageBox = styled.div`
   border: 1px solid #f5f5f5;
 `;
 
-export const ProductImage = styled.img`
-  width: 100%;
-  min-width: 300px;
-  max-width: 400px;
-`;
-
 export const ManualLink = styled.a`
   display: flex;
   align-items: center;
