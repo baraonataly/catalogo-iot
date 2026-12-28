@@ -2,15 +2,16 @@ import { useNavigate } from "react-router-dom";
 
 import { useFeaturedDevices } from "../../hooks/useFeaturedDevices";
 
-import { Title } from "../Globalstyles";
-import {
-  PageTitleWrapper,
-  CategoryList,
-  CategoryCard,
-  CategoryImage,
-  CategoryName,
-} from "./styles";
 import createSlug from "../../utils/createSlug";
+
+import { DeviceImage, Title } from "../Globalstyles";
+import {
+  CategoryCard,
+  CategoryList,
+  CategoryName,
+  Container,
+  PageTitleWrapper,
+} from "./styles";
 
 const Home = () => {
   const { data, isLoading, error } = useFeaturedDevices();
@@ -30,7 +31,7 @@ const Home = () => {
   }
 
   return (
-    <div>
+    <Container>
       <PageTitleWrapper>
         <Title>Conheça Nossos Produtos</Title>
       </PageTitleWrapper>
@@ -41,15 +42,13 @@ const Home = () => {
             key={category.id}
             onClick={() => goToCategory(category.type)}
           >
-            <div>
-              <CategoryImage src={category.image} alt={category.name} />
-            </div>
+            <DeviceImage src={category.image} alt={category.name} />
 
             <CategoryName>{category.type}</CategoryName>
           </CategoryCard>
         ))}
       </CategoryList>
-    </div>
+    </Container>
   );
 };
 
