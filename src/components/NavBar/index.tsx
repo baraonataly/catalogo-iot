@@ -1,4 +1,4 @@
-import React from "react";
+import React, { type Dispatch, type SetStateAction } from "react";
 import { Link } from "react-router-dom";
 
 import {
@@ -17,13 +17,12 @@ import LinkedinButton from "../../assets/icons/Linkedin";
 import YoutubeButton from "../../assets/icons/Youtube";
 import FacebookButton from "../../assets/icons/Facebook";
 
-const Navbar = ({
-  isDarkTheme,
-  setIsDarkTheme,
-}: {
+interface NavbarProps {
   isDarkTheme: boolean;
-  setIsDarkTheme: React.Dispatch<React.SetStateAction<boolean>>;
-}) => {
+  setIsDarkTheme: Dispatch<SetStateAction<boolean>>;
+}
+
+const Navbar: React.FC<NavbarProps> = ({ isDarkTheme, setIsDarkTheme }) => {
   const toggleTheme = () => setIsDarkTheme((prev) => !prev);
 
   return (
