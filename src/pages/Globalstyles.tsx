@@ -15,11 +15,15 @@ export const Container = styled.div`
   flex-direction: column;
 
   width: 100%;
-  padding: 40px 50px;
+  padding: 2rem 8rem;
   box-sizing: border-box;
 
-  @media (max-width: 768px) {
+  @media (max-width: 425px) {
     padding: 16px;
+  }
+
+  @media (min-width: 426px) and (max-width: 900px) {
+    padding: 0 3rem;
   }
 `;
 
@@ -221,7 +225,9 @@ export const DeviceNameWrapper = styled.div`
   display: flex;
   align-items: center;
   justify-content: center;
-  padding: 10px 0;
+  text-align: center;
+
   height: 40px;
   width: 80%;
+  padding: 10px 0;
 `;
