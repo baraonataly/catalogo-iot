@@ -18,7 +18,7 @@ export const Container = styled.div`
   padding: 2rem 8rem;
   box-sizing: border-box;
 
-  @media (max-width: 425px) {
+  @media (max-width: 426px) {
     padding: 16px;
   }
 
