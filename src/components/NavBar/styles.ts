@@ -11,6 +11,10 @@ export const Container = styled.div`
   width: 100%;
   margin-top: 15px;
   padding: 0 15px;
+
+  @media (max-width: 768px) {
+    padding: 0;
+  }
 `;
 
 export const ContentWrapper = styled.div`
@@ -20,9 +24,9 @@ export const ContentWrapper = styled.div`
   align-items: center;
   justify-content: space-between;
 
-  @media (max-width: 400px) {
+  @media (max-width: 768px) {
     gap: 8px;
-    justify-content: start;
+    justify-content: center;
   }
 `;
 
@@ -34,25 +38,25 @@ export const LogoImage = styled.img`
 export const LogoWrapper = styled.div`
   width: 30%;
   display: flex;
-  justify-content: flex-end;
+  justify-content: center;
+  margin-left: 30px;
 
   @media (max-width: 768px) {
-    width: 45%;
+    width: 40%;
+    margin-left: 16px;
   }
 `;
 
 export const SocialBar = styled.div`
   display: flex;
   flex-direction: row;
-  justify-content: center;
+  justify-content: space-evenly;
   align-items: baseline;
-
   width: 35%;
-  gap: 50px;
 
-  @media (max-width: 425px) {
+  @media (max-width: 768px) {
     width: 50%;
-    gap: 15px;
+    gap: 5px;
   }
 `;
 
@@ -60,7 +64,7 @@ export const SocialLinks = styled.div`
   display: flex;
   flex-direction: row;
   align-items: baseline;
-  gap: 10px;
+  gap: 18px;
 
   @media (max-width: 768px) {
     gap: 8px;
@@ -69,6 +73,10 @@ export const SocialLinks = styled.div`
 
 export const IconLink = styled.a`
   color: ${({ theme }) => theme.text};
+
+  &:hover {
+    color: #5db2c9;
+  }
 `;
 
 export const ThemeSwitch = styled(Switch)`
